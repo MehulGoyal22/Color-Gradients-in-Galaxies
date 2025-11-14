@@ -1,0 +1,26 @@
+name: ap-galphoto
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - astropy
+  - photutils            # includes photutils.isophote
+  - sep                  # source extraction & masks
+  - scikit-image         # image ops (morphology, filters)
+  - reproject            # WCS reprojection
+  - astroquery           # catalog queries for ZP stars etc.
+  - regions              # DS9/footprints
+  - shapely              # region geometry helpers
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - pip:
+      - autoprof        # AutoProf from PyPI
+      - extinction      # simple extinction law utilities
+      - dustmaps        # MW extinction maps (needs one-time data download)
